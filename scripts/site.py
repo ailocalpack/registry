@@ -94,6 +94,12 @@ def download(label, kind="accent", sym="i-download", size=" sm", end=False, attr
 
 # ---------------------------------------------------------------- data
 
+def both_names(tag):
+    """`Vietnamese (Tiếng Việt)`: the English name for readers of the site and the native one beside it."""
+    english, native = english_name(tag), native_name(tag)
+    return english if english == native else f"{english} ({native})"
+
+
 class Game:
     def __init__(self, game_id, name, image, store, engine, packs, requests):
         self.id, self.name, self.image, self.store = game_id, name, image, store
@@ -315,7 +321,7 @@ class Site:
         return f"""<div class="req" data-lang="{e(lang)}" data-votes="{votes}">
   <div class="votes"><b>{votes}</b><span>asked</span></div>
   <a class="thumb" href="{pre}games/{e(game.folder)}/" tabindex="-1" aria-hidden="true">{thumb}</a>
-  <div class="what"><h3><a href="{pre}games/{e(game.folder)}/">{e(game.name)}</a> <span class="to">→ {e(native_name(lang))}</span></h3>
+  <div class="what"><h3><a href="{pre}games/{e(game.folder)}/">{e(game.name)}</a> <span class="to">→ {e(both_names(lang))}</span></h3>
     <div class="line"><span>{e(ENGINES.get(game.engine, "Engine not known yet") if game.engine else "Engine not known yet")}</span><span>{other}</span>{claim_html}</div></div>
   <div class="acts">{primary}<a class="btn ghost sm" href="{discussion}" aria-label="Me too: add your vote on GitHub, {votes} asked">{icon("i-hand", "i sm")}Me too</a></div>
 </div>"""

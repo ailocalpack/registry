@@ -192,6 +192,13 @@ class SiteTest(unittest.TestCase):
         self.assertIn("@lampwright is on it · translating · 62%", requests)
         self.assertIn("translation requested", self.read("games", "steam-800", "index.html"))
 
+    def test_a_request_row_names_its_language_in_english_and_natively(self):
+        # Arrange / Act
+        self.build()
+
+        # Assert
+        self.assertIn('<span class="to">→ Russian (Русский)</span>', self.read("requests", "index.html"))
+
     def test_the_game_page_lists_each_pack_with_build_os_agent_and_reviews(self):
         # Arrange / Act
         self.build()
