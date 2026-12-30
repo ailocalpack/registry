@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "claude-code-2",
+  "game": "steam:32360",
+  "gameName": "The Secret of Monkey Island: Special Edition",
+  "language": "ru",
+  "title": "Claude Code translation",
+  "authors": [
+    {
+      "github": "maximiliysiss",
+      "name": "Maxim Zimin"
+    }
+  ],
+  "revision": 1,
+  "revisions": [
+    {
+      "revision": 1,
+      "date": "2026-12-30T16:48:28Z",
+      "by": "maximiliysiss"
+    }
+  ],
+  "status": "alpha",
+  "agent": {
+    "id": "claude-code",
+    "version": "2.1.325",
+    "model": "claude-sonnet-5-5",
+    "quality": "balanced"
+  },
+  "builds": [
+    {
+      "buildId": "19295",
+      "files": {
+        "Monkey1.pak": "fb66e7b1646f8bcacc097d3ed3c30691495cdd60dcbab0317a9e27dfd7dffa51",
+        "audio/speech.info": "14dfac82c4f58796a8fbf22501be5c92dcbc4806065bd6a6e78e9d04f72b7096",
+        "localization/uiText.info": "a89b1f911b36825e8cceb8bb2d9ea4a26947506c7371553469d7679dec883584"
+      },
+      "os": "windows"
+    }
+  ],
+  "strings": {
+    "path": "strings/strings.json.gz",
+    "sha256": "6ace0b312e781244617238e98fdb968f4c15cd7727f3cfb601709d02b4545e21",
+    "size": 166743
+  },
+  "patch": {
+    "format": "vcdiff",
+    "url": "https://github.com/ailocalpack/registry/releases/download/patches/steam-32360-ru-claude-code-2-1.zip",
+    "sha256": "48f21f4fc2b6724326c885e3cfb1013d39e444c05a00729dff716b51e294a7ef",
+    "size": 5449347,
+    "files": {
+      "Monkey1.pak": "b88f0a60f531818c38804509228eb60e97b4e4eb50a68656cbd7aacc71d2e4c2",
+      "audio/speech.info": "9f47129d24edfb90c802668ac3fb0fbeeaf795b7ab298000cd8c178143b2a01b",
+      "localization/uiText.info": "50eacc7592b02730a12a5f8edb920ce4bdde822ed022f86333bfa57a30139696"
+    }
+  },
+  "coverage": {
+    "translated": 5157,
+    "total": 5157
+  },
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-30T16:48:28Z",
+  "updated": "2026-12-30T16:48:28Z"
+}
