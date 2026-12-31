@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "claude-code",
+  "game": "steam:698780",
+  "gameName": "Doki Doki Literature Club",
+  "language": "pl",
+  "title": "Claude Code translation",
+  "authors": [
+    {
+      "github": "maximiliysiss",
+      "name": "Maxim Zimin"
+    }
+  ],
+  "revision": 1,
+  "revisions": [
+    {
+      "revision": 1,
+      "date": "2026-12-31T14:14:47Z",
+      "by": "maximiliysiss"
+    }
+  ],
+  "status": "alpha",
+  "agent": {
+    "id": "claude-code",
+    "version": "2.1.325",
+    "model": "claude-sonnet-5-5",
+    "quality": "balanced"
+  },
+  "builds": [
+    {
+      "buildId": "2691100",
+      "files": {
+        "game/fonts.rpa": "d48beafa7e1f3171b0e8e312f857af0e7eb387ef1e524a5be2595d46652d2018",
+        "game/scripts.rpa": "da7ba6d3cf9ec1ae666ec29ae07995a65d24cca400cd266e470deb55e03a51d4",
+        "renpy/common/00action_file.rpy": "759a6c734718c94056c63b117d27f367346bfe71599ef49a8be9e5c5a3fa72db",
+        "renpy/common/00gui.rpy": "52c70bbf134535feb7d55bb0d2884eff887d6cf311fb1610d61f425a43c27dd5",
+        "renpy/common/00layout.rpy": "a4f79a8266b84d40fc9d35e0956cb9e89425e52b0eea8d9813d90c03ca72fa62"
+      },
+      "os": "windows"
+    }
+  ],
+  "strings": {
+    "path": "strings/strings.json.gz",
+    "sha256": "e0e50ea30c89757a55cbc6a2740f6a87789a9b02636ab79575241b250b544827",
+    "size": 374902
+  },
+  "patch": {
+    "format": "vcdiff",
+    "url": "https://github.com/ailocalpack/registry/releases/download/patches/steam-698780-pl-claude-code-1.zip",
+    "sha256": "8e737b88cd870197a04ebc4c7725c5da208360468c5ff5cbe7404186a099238b",
+    "size": 5599231,
+    "files": {
+      "game/fonts.rpa": "11e2aad4a2b2a023851cbd9278cbf209300bd901f0d5fc732b64a588b6a259ca",
+      "game/scripts.rpa": "96064ea4604ca5ab420fb2a8507db29214a47b07154c1dfb4bdba31876e9df77",
+      "renpy/common/00action_file.rpy": "590829924884c4f1c80e13cec223fb8e9b430d944c834feec16978274313817d",
+      "renpy/common/00gui.rpy": "a317070b0d28e7938c2b19af5a353d81632e646ffd5474519d26aa84e59050b3",
+      "renpy/common/00layout.rpy": "7bb7cee258c85b74299222fb2ee884bff9a1d5a9b1b35e4c5d2e98a3a4bba5ce"
+    }
+  },
+  "coverage": {
+    "translated": 11282,
+    "total": 11282
+  },
+  "license": "CC-BY-SA-4.0",
+  "created": "2026-12-31T14:14:47Z",
+  "updated": "2026-12-31T14:14:47Z"
+}
